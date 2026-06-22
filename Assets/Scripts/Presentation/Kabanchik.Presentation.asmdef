@@ -1,0 +1,23 @@
+{
+    "name": "Kabanchik.Presentation",
+    "rootNamespace": "Kabanchik.Presentation",
+    "references": [
+        "Unity.Cinemachine",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.cinemachine",
+            "expression": "3.0.0",
+            "define": "CINEMACHINE_PRESENT"
+        }
+    ],
+    "noEngineReferences": false
+}
